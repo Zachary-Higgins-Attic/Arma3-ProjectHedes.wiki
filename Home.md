@@ -1,1 +1,1 @@
-asd
+This is the home page. Something cool should go here.
