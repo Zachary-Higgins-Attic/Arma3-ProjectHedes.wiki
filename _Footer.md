@@ -1,1 +1,1 @@
-![](https://github.com/mrzachhigginsofficial/Arma3-ProjectHedes/raw/main/wiki/assets/wikifooter.PNG)
+If you are interested in contributing or putting together some art work, please contact me @ zachhiggins@gmail.com.
