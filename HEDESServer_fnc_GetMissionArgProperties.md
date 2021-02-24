@@ -6,6 +6,8 @@ Description: The purpose of this function is to extend the capabilities of the P
 
 Input: [config,propertyname]
 
+Output: [array of properties]
+
 ***
 
 ### Example:
