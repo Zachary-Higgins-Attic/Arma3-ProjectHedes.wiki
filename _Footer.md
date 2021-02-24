@@ -1,0 +1,1 @@
+![](https://github.com/mrzachhigginsofficial/Arma3-ProjectHedes/raw/main/wiki/assets/wikifooter.PNG)
