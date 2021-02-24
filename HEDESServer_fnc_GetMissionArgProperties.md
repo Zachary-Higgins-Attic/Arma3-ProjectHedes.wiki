@@ -2,7 +2,7 @@
 
 Function Name: HEDESServer_fnc_GetMissionArgProperties
 
-Description: The purpose of this function is to extend the capabilities of the Project Hedes framework. Properties can be dynamically passed to functions based on the config. It is important to note that the function these properties are passed to, must accept these parameters. This is considered a core functionality of the framework and typically does not need modified, but may be re-used in functions for custom scenarios.
+Description: The purpose of this function is to extend the capabilities of the Project Hedes framework. Properties can be dynamically passed to functions based on the config (see below). While outside the scope of this document, it is important to note that the function these properties are passed to, must accept these parameters. This is the primary use case for this function and should be taken into consideration when building a mission config. This is considered a core functionality of the framework and typically does not need modified, but may be re-used in functions for custom scenarios.
 
 Input: [config,propertyname]
 
