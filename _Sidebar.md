@@ -1,1 +1,1 @@
-**Project Hedes Functions**
+[Project Hedes Functions](https://github.com/mrzachhigginsofficial/Arma3-ProjectHedes/wiki/Porject-Hedes-Functions)
