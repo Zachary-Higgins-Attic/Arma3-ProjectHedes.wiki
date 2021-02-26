@@ -38,4 +38,6 @@ private _enemygroup = netID([getPos aPosition, east, 5] call BIS_fnc_spawnGroup)
 private _enemygroup2 = netID([getPos aPosition, east, 5] call BIS_fnc_spawnGroup);
 _enemygroup +_enemygroup2
 [(netid group player),'HEDESServer_Profile_PlayerMissionTracker',[_enemygroup,_enemygroup2]] call HEDESServer_Profile_PlayerMissionTracker;
+
+HEDESServer_Profile_PlayerMissionTracker select 0 select 3 //[Alpha1-1, Alpha2-1] (array of groups that were added to the tracker)
 ```
