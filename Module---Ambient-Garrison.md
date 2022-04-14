@@ -1,4 +1,5 @@
 # Overview 
+### Module Introduction
 The Ambient Garrison Module allows creators to populate specific areas within their scenario with a group of infantry units. These units can be configured to behave in 1 of 5 ways. Units are only simulated when players are in range, and are only replenished when enemy players are outside their dynamic simulation range. Groups can be configured to patrol, defend, or garrison.
 
 # Parameters
@@ -27,6 +28,19 @@ The Ambient Garrison Module allows creators to populate specific areas within th
 - Units are added to the global cleanup list (to be used with the HEDES cleanup module).
 - Unit simulation is paused until any player enters the dynamic simulation range of ANY of the garrison group units.
 - When units are killed, the group is replenished once enemy players leave the dynamic simulation range of any group members.
+
+### Alternative behaviors
+Synced Triggers
+- This module can be synced to multiple triggers and replicate its behavior across multiple zones.
+- Triggers act as the spawn point (see instructions below).
+- The local trigger that the module creates by default will be disabled and only the synced triggers will be used.
+- The module's behavior will be replicated across all areas.
+
+Synced Sector Control Modules
+- This module can be synced to a sector control module.
+- When the module ownership changes, so does the side of NEW garrisoned units. Old garrison units remain until cleaned up.
+- This feature does not support modded units or custom factions yet. This is on the roadmap but not complete.
+
 
 # Demonstration
 ### In the 3den Editor
@@ -60,10 +74,7 @@ The Ambient Garrison Module allows creators to populate specific areas within th
 
 ![image](https://user-images.githubusercontent.com/53547287/163322523-97bd1edf-6df8-4d0a-a955-6783548d2054.png)
 
+7. Go crazy and try to break it. Send me your feedback.
 
-# Nuances
-``` 
-This module can be synced with a Sector Control Module. The units spawning in will match the side of the controlling faction. Leftover units belonging to the previous owner will be cleaned up using the Cleanup Module, and will not disappear immediately. You'll have to fight them.
+![image](https://user-images.githubusercontent.com/53547287/163323379-c2496fe1-1f4b-4187-9735-b85c0c3c9ef1.png)
 
-This feature does not support modded units or custom factions yet. This is on the roadmap but not complete.
-```
