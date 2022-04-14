@@ -61,11 +61,9 @@ The Ambient Garrison Module allows creators to populate specific areas within th
 ![image](https://user-images.githubusercontent.com/53547287/163322523-97bd1edf-6df8-4d0a-a955-6783548d2054.png)
 
 
-# References
-### Reference Image
-![image](https://user-images.githubusercontent.com/53547287/163319227-77aa037a-12c9-4d57-bd06-5222d060e67e.png)
+# Nuances
+``` 
+This module can be synced with a Sector Control Module. The units spawning in will match the side of the controlling faction. Leftover units belonging to the previous owner will be cleaned up using the Cleanup Module, and will not disappear immediately. You'll have to fight them.
 
-
-### Reference Image - Configurable Unit Behaviors
-![image](https://user-images.githubusercontent.com/53547287/163319242-035318da-d682-4451-b033-003d7f442c6c.png)
-
+This feature does not support modded units or custom factions yet. This is on the roadmap but not complete.
+```
