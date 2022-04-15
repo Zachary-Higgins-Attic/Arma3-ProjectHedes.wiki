@@ -25,3 +25,18 @@ Synced Triggers
 - Triggers act as the spawn point (see instructions below).
 - The local trigger that the module creates by default will be disabled and only the synced triggers will be used.
 - The module's behavior will be replicated across all areas.
+
+# Demonstration
+### In the 3den Editor
+
+1. Find and place the HEDES Area Ambient Civs Module.
+
+2. Optional - Sync a few triggers to this module where you want civilians to appear.
+
+![image](https://user-images.githubusercontent.com/53547287/163648836-dfd4cac7-789d-460f-ac86-a3b16e8af697.png)
+
+3. Test Scenario Pt. 1 - Remain out of range and observe in spectator mode. Note the units have their simulation disabled.
+![image](https://user-images.githubusercontent.com/53547287/163648985-3fe66ffd-2ac5-4941-8f0a-93183cf4b644.png)
+
+4. Test Scenario Pt. 2 - Move-in range of module and observe in spectator mode. Note the units have their simulation enabled and are carrying out their configured task.
+
