@@ -35,6 +35,10 @@ Synced Triggers
 - Triggers act as the spawn point (see instructions below).
 - The local trigger that the module creates by default will be disabled and only the synced triggers will be used.
 - The module's behavior will be replicated across all areas.
+- Multiple modules can be synced to a single trigger to create complex garrison behaviors (some units patrol, some units garrison buildings).
+![image](https://user-images.githubusercontent.com/53547287/163646180-22faee50-5eb4-4b16-ae52-430322d8aa7e.png)
+![image](https://user-images.githubusercontent.com/53547287/163646272-03540fdb-e0c5-4cc9-afca-7d0c344ee72e.png)
+
 
 Synced Sector Control Modules
 - This module can be synced to a sector control module.
