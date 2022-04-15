@@ -1,6 +1,7 @@
 # Overview 
 ### Module Introduction
 **Module Location**: Systems > Project Hedes Ambient Modules > Area Ambient Garrison
+
 The Ambient Garrison Module allows creators to populate specific areas within their scenario with a group of infantry units. These units can be configured to behave in 1 of 5 ways. Units are only simulated when players are in range, and are only replenished when enemy players are outside their dynamic simulation range. Groups can be configured to patrol, defend, or garrison.
 
 # Parameters
