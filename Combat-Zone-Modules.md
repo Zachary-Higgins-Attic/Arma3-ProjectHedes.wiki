@@ -22,7 +22,7 @@ The combat point module is the area where units will attack. All groups are issu
 - _Combat Zone Point Module_
 
 ### Landing Zone Modules
-Units will offload at these points. Please note, that para-drops cover a large area. If you are going to use a para-drop, please consider increasing your simulation distance appropriately. During map development, if you would like to see a marker where units are attempting to land, place this in your characters init `HEDES_DEBUG=true`. The module areas are resizable and units will pick a random point within the module to land.
+Units will offload at these points. Please note, that para-drops cover a large area. If you are going to use a para-drop, please consider increasing your simulation distance appropriately. During map development, if you would like to see a marker where units are attempting to land, place this in your characters init `HEDES_DEBUG=true`. The module areas are resizable and units will pick a random point within the module to land. These are NOT needed if the sides spawner type is set to "Infantry on Foot" in the Combat Zone Manager Module. 
 - _Independent Landing Zone_
 - _East Landing Zone_
 - _West Landing Zone_
