@@ -1,1 +1,1 @@
-If you are interested in contributing or putting together some art work, please contact me @ zachhiggins@gmail.com.
+If you are interested in contributing, please join the Discord and join the conversation!
