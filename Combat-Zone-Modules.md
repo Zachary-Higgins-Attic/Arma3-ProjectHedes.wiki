@@ -2,6 +2,10 @@
 ### Modules Introduction
 Project Hedes contains a framework for creating dynamic combat areas. The following diagram demonstrates how these combat zones should be configured. You do not need to add a spawn or LZ for each side. The combat and LZ modules can be resized. If you do not add a spawn point for a side, the respective side will not spawn.
 
+***
+**NOTE: If a sides Spawner Type is set to "Infantry On Foot", a landing zone is NOT needed for that side.**
+***
+
 # Modules
 ### Manager Module
 All combat zone code is executed from this module. It is in essence, the "brain". The manager module is responsible for instantiating the main thread, identifying synchronized modules, and building the scenario. Every 30 seconds, the main thread will re-evaluate the combat area, pick a new combat point (if multiple synced) and spawn new units.
