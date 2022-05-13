@@ -31,7 +31,7 @@ Units will offload at these points. Please note, that para-drops cover a large a
 ![combatpointconfig drawio (3)](https://user-images.githubusercontent.com/53547287/163854516-1ad18e29-1981-4740-9fb3-f211be967a2f.png)
 
 # Additional Notes
-- If using a custom spawner like NR6 mode, you can use the following code in the group leaders init to have them participate in the attack. In this example, the distance parameter is configurable and assumes the combat zone point module is within 500 meters of the spawned group.
+- If using a custom spawner like NR6, you can use the following code in the group leaders init to have them participate in the attack. In this example, the distance parameter is configurable and assumes the combat zone point module is within 500 meters of the spawned group.
 ```
 _dis = 500;
 _pos = getpos selectrandom(_this nearEntities _dis select {typeof _x == 'HEDES_CombatZoneModules_Point'});
