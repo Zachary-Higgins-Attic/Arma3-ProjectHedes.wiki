@@ -3,7 +3,7 @@
 Project Hedes contains a framework for creating dynamic combat areas. The following diagram demonstrates how these combat zones should be configured. You do not need to add a spawn or LZ for each side. The combat and LZ modules can be resized. If you do not add a spawn point for a side, the respective side will not spawn.
 
 ***
-**Notes: **
+**Notes:**
 - If a sides Spawner Type is set to "Infantry On Foot", a landing zone is NOT needed for that side.
 - As of Update 8, a new default setting was introduced. Units are now set to always move towards the current objective, rather than loitering at their originally assigned task. This can be disabled in the combat zone manager module and is global for all sides.
 ***
