@@ -6,6 +6,7 @@ Project Hedes contains a framework for creating dynamic combat areas. The follow
 **Notes:**
 - If a sides Spawner Type is set to "Infantry On Foot", a landing zone is NOT needed for that side.
 - As of Update 8, a new default setting was introduced. Units are now set to always move towards the current objective, rather than loitering at their originally assigned task. This can be disabled in the combat zone manager module and is global for all sides.
+- Units will spawn whether players can see their spawn point or not. It is recommended to place the spawner modules in a hidden area (like the woods, or an airplane hanger - or wherever you want).
 ***
 
 # Modules
